@@ -1,0 +1,1 @@
+We have completed our first meeting. Here is the decisions of our meeting.
