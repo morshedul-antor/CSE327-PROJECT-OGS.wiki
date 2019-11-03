@@ -1,1 +1,1 @@
-[coding-standard2](https://github.com/morshedul-antor/CSE327-PROJECT-OGS/blob/master/coding-standard2.pdf)
+[Coding_Standard _1](https://github.com/morshedul-antor/CSE327-PROJECT-OGS/blob/master/Coding_Standard_1.docx)[coding-standard2](https://github.com/morshedul-antor/CSE327-PROJECT-OGS/blob/master/coding-standard2.pdf)
