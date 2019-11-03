@@ -1,1 +1,1 @@
-Details of user story
+[User story for product and search feature](https://github.com/morshedul-antor/CSE327-PROJECT-OGS.wiki.git)Details of user story
