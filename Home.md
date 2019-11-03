@@ -1,1 +1,1 @@
-Welcome to the CSE327-PROJECT-OGS wiki!
+Welcome to the Project Online Grocery Shop wiki!
