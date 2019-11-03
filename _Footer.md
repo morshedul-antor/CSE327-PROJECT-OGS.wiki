@@ -1,1 +1,1 @@
-[User](https://www.overleaf.com/project/5dbea076a93e940001efb3fb)[Meeting Minutes 1](https://github.com/morshedul-antor/CSE327-PROJECT-OGS/blob/master/Meeting%20Minutes%201.docx)
+[Meeting Minutes 1](https://github.com/morshedul-antor/CSE327-PROJECT-OGS/blob/master/Meeting%20Minutes%201.docx)
