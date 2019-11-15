@@ -2,5 +2,5 @@
 
 [AddCart+Reminder-AN](https://github.com/morshedul-antor/CSE327-PROJECT-OGS/blob/antor/ui-cart%2Breminder.pdf)
 
-[Search-MM]https://github.com/morshedul-antor/CSE327-PROJECT-OGS/blob/maliha/Search_page
-[Product-MM]https://github.com/morshedul-antor/CSE327-PROJECT-OGS/blob/maliha/product%20page
+[Search-MM](https://github.com/morshedul-antor/CSE327-PROJECT-OGS/blob/maliha/Search_page)
+[Product-MM](https://github.com/morshedul-antor/CSE327-PROJECT-OGS/blob/maliha/product%20page)
