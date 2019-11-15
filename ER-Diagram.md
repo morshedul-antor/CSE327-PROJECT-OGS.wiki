@@ -1,1 +1,2 @@
-https://github.com/morshedul-antor/CSE327-PROJECT-OGS/upload/maliha.mamtaz
+https://github.com/morshedul-antor/CSE327-PROJECT-OGS/blob/maliha/Er%20diagram
+
