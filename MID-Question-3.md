@@ -1,1 +1,1 @@
-[OddPrime and MaximumNumber checking][https://github.com/morshedul-antor/CSE327-PROJECT-OGS/blob/antor/Question%203.pdf]
+[OddPrime and MaximumNumber checking](https://github.com/morshedul-antor/CSE327-PROJECT-OGS/blob/antor/Question%203.pdf)
