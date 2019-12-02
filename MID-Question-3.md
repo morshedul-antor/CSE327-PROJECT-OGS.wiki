@@ -1,4 +1,4 @@
-<?php
+#<?php
 /**
  * [OddPrimeCheck function for checking odd and prime number]
  * @param [is_integer] $Num [local variable]
